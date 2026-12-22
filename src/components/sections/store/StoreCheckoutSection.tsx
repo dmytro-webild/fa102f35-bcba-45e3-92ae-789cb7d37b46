@@ -63,7 +63,7 @@ const STORE_PRODUCTS: Product[] = [
         label: "Prenda • Vista Posterior"
       },
       {
-        src: "https://images.pexels.com/photos/32228687/pexels-photo-32228687.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=32228687",
+        src: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797923867213-g7ueleif.png",
         alt: "Modelo luciendo la Chaqueta Denim Urbana en la ciudad",
         type: "model",
         label: "Modelo • Estilo Urbano"
