@@ -268,20 +268,20 @@ const STORE_PRODUCTS: Product[] = [
         label: "Prenda • Detalle Bolsillos"
       },
       {
-        src: "photo://urban model wearing black cargo trousers outdoor streetwear",
-        alt: "Modelo posando con Pantalón Cargo Streetwear VIBE GUA",
+        src: "https://img.b2bpic.net/free-photo/portrait-young-woman-dressed-2000-s-fashion-style_23-2149870093.jpg",
+        alt: "Portrait of young woman dressed in 2000s fashion style",
         type: "model",
         label: "Modelo • Lookbook Urbano"
       },
       {
-        src: "photo://streetwear model posing black cargo pants city backdrop",
-        alt: "Modelo en la ciudad luciendo pantalones cargo tácticos",
+        src: "https://img.b2bpic.net/free-photo/close-up-portrait-beautiful-teenager_23-2149153357.jpg",
+        alt: "Close up portrait of beautiful teenager",
         type: "model",
         label: "Modelo • Street Style"
       },
       {
-        src: "photo://urban fashion model cargo trousers street view",
-        alt: "Modelo posando con pantalón cargo arquitectura urbana",
+        src: "https://img.b2bpic.net/free-photo/outdoor-photo-gorgeous-caucasian-lady-with-red-hair-walking-around-town-fashionable-female-model-straw-hat-posing-with-pleasure-warm-day_197531-10162.jpg",
+        alt: "Outdoor photo of gorgeous caucasian lady with red hair walking around town. Fashionable female model in straw hat posing",
         type: "model",
         label: "Modelo • Arquitectura Urb"
       }
