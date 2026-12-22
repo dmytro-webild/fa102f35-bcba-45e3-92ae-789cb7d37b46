@@ -20,7 +20,7 @@ const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 const EASE = CustomEase.create("arc-carousel", "0.25, 0.1, 0, 1");
 const DURATION = 1;
 
-export type CardWheelSliderItem = { title: string; description?: string } & ({ imageSrc: string; videoSrc?: never } | { videoSrc: string; imageSrc?: never });
+export type CardWheelSliderItem = { title: string; description?: string; price?: string } & ({ imageSrc: string; videoSrc?: never } | { videoSrc: string; imageSrc?: never });
 
 type CardWheelControls = { prev: () => void; next: () => void; goTo: (index: number) => void; active: number; count: number };
 
@@ -287,9 +287,17 @@ const CardWheelSlider = ({ items = DEFAULT_ITEMS, className = "", renderItem, re
                   ) : (
                     <Media src={item.imageSrc} alt="" draggable={false} className="absolute inset-0 h-full w-full object-cover" />
                   )}
+                  {item.price && (
+                    <span className="absolute top-2.5 right-2.5 bg-accent text-accent-foreground font-serif text-xs font-bold px-2.5 py-1 rounded-[var(--radius)] shadow-md">
+                      {item.price}
+                    </span>
+                  )}
                 </div>
                 <div className={cn("flex flex-col gap-1 px-3 py-1 xl:px-3.5 xl:py-1.5 2xl:px-4 2xl:py-2", centerText && "items-center text-center")}>
-                  <h3 className="text-xl md:text-2xl 2xl:text-3xl font-semibold leading-tight font-serif text-foreground">{item.title}</h3>
+                  <div className="flex items-center justify-between gap-2">
+                    <h3 className="text-xl md:text-2xl 2xl:text-3xl font-semibold leading-tight font-serif text-foreground">{item.title}</h3>
+                    {item.price && <span className="text-lg font-serif font-bold text-accent shrink-0">{item.price}</span>}
+                  </div>
                   {showDescription && item.description && <p className="text-sm md:text-base 2xl:text-lg leading-snug text-balance text-muted-foreground">{item.description}</p>}
                 </div>
               </div>
