@@ -1,6 +1,53 @@
 import HeroStatsTakeover from "@/components/sections/hero/HeroStatsTakeover";
 import FeaturesRideAlongRows from "@/components/sections/features/FeaturesRideAlongRows";
 import FaqHighlightRows from "@/components/sections/faq/FaqHighlightRows";
+import LaserFlow from "@/components/showcase/LaserFlow";
+import CardWheelSlider from "@/components/animation/CardWheelSlider";
+import NickhoRollLabel from "@/components/kit/NickhoRollLabel";
+import Media from "@/components/kit/Media";
+
+const PRODUCTS = [
+  {
+    title: "Chaqueta Denim Urbana",
+    description: "Confeccionada a mano con acabados duraderos y actitud callejera única.",
+    meta: "Edición limitada",
+    href: "#home",
+    imageSrc: "https://img.b2bpic.net/free-photo/portrait-redhead-girl-wearing-trendy-clothes-with-wireless-headphones-holding-takeaway-coffee-outside-cafe_613910-17706.jpg",
+    imageAlt: "Portrait of a redhead girl wearing trendy clothes with wireless headphones holding takeaway coffee outside the cafe."
+  },
+  {
+    title: "Polera Oversize VIBE",
+    description: "Algodón cien por ciento orgánico con corte holgado y diseño minimalista.",
+    meta: "100% orgánico",
+    href: "#home",
+    imageSrc: "https://img.b2bpic.net/free-photo/upset-european-man-white-shirt-with-tattooed-arms-sitting-outdoors_181624-59916.jpg",
+    imageAlt: "Upset European man in a white shirt with tattooed arms sitting outdoors"
+  },
+  {
+    title: "Gorros y Accesorios Street",
+    description: "Detalles artesanales que completan tu estilo urbano diario con autenticidad.",
+    meta: "Diseño exclusivo",
+    href: "#home",
+    imageSrc: "https://img.b2bpic.net/free-photo/stylish-casual-hipster-girl-cap-jeans-wear-against-large-graffiti-wall_627829-7731.jpg",
+    imageAlt: "Stylish casual hipster girl in cap and jeans wear against large graffiti wall"
+  },
+  {
+    title: "Colección Edición Arte",
+    description: "Piezas únicas pintadas a mano inspiradas en el arte urbano contemporáneo.",
+    meta: "12+ diseños",
+    href: "#home",
+    imageSrc: "https://img.b2bpic.net/free-photo/young-stylish-skateboarder-black-hoodie-cap-sits-ramp-skatepark-summer-time_613910-20869.jpg",
+    imageAlt: "Young stylish skateboarder in a black hoodie and cap sits on the ramp in the skatepark in the summer time"
+  },
+  {
+    title: "Conjuntos Urbanos Unisex",
+    description: "Prendas cómodas con estilo propio y materiales de alta calidad artesanal.",
+    meta: "Estilo propio",
+    href: "#home",
+    imageSrc: "https://img.b2bpic.net/free-photo/modern-interracial-young-couple-wearing-sunglasses-standing-staircase-looking-each-other_23-2148151901.jpg",
+    imageAlt: "Modern interracial young couple wearing sunglasses standing on staircase looking at each other"
+  }
+];
 
 export default function HomePage() {
   return (
@@ -36,51 +83,47 @@ export default function HomePage() {
         />
       </div>
 
+      <div id="laser-panel" data-webild-section="LaserFlowPanel" data-webild-section-id="LaserFlowPanel-1" data-section="laser-panel">
+        <section className="py-[var(--section-space)] bg-background">
+          <div className="w-[var(--container)] mx-auto">
+            <LaserFlow color="var(--primary)" beam={0.5} followPointer={true}>
+              <div className="p-8 md:p-12 card rounded-[var(--radius-card)] border border-border bg-card text-card-foreground flex flex-col md:flex-row items-center justify-between gap-8">
+                <div className="max-w-xl space-y-4">
+                  <h2 className="text-3xl md:text-5xl font-serif text-foreground leading-tight">Panel VIBE GUA</h2>
+                  <p className="text-[length:var(--text-body)] text-muted-foreground leading-relaxed">
+                    Explora nuestras prendas con actitud. El haz de luz resalta la artesanía y el diseño exclusivo confeccionado en nuestros talleres locales.
+                  </p>
+                  <div className="pt-2">
+                    <a href="#card-wheel" className="btn-primary inline-flex">
+                      <NickhoRollLabel text="Ver colección" />
+                    </a>
+                  </div>
+                </div>
+                <div className="w-full md:w-1/3 aspect-video rounded-[var(--radius-image)] overflow-hidden relative border border-border shrink-0">
+                  <Media src="https://img.b2bpic.net/free-photo/portrait-redhead-girl-wearing-trendy-clothes-with-wireless-headphones-holding-takeaway-coffee-outside-cafe_613910-17706.jpg" alt="VIBE GUA fashion" className="w-full h-full object-cover" />
+                </div>
+              </div>
+            </LaserFlow>
+          </div>
+        </section>
+      </div>
+
+      <div id="card-wheel" data-webild-section="CardWheelSection" data-webild-section-id="CardWheelSection-1" data-section="card-wheel">
+        <section className="py-[var(--section-space)] bg-background overflow-hidden">
+          <div className="w-[var(--container)] mx-auto text-center mb-8">
+            <h2 className="text-3xl md:text-5xl font-serif text-foreground">Colección Urbana en Círculo</h2>
+            <p className="text-muted-foreground text-balance max-w-xl mx-auto mt-2 text-[length:var(--text-body)]">
+              Desliza las tarjetas en círculo para descubrir los diseños exclusivos de VIBE GUA.
+            </p>
+          </div>
+          <CardWheelSlider items={PRODUCTS} />
+        </section>
+      </div>
+
       <div id="services" data-webild-section="FeaturesRideAlongRows" data-webild-section-id="FeaturesRideAlongRows-1" data-section="services" data-scene>
         <FeaturesRideAlongRows
           title="Vive la esencia de VIBE GUA"
-          items={[
-            {
-              title: "Chaqueta Denim Urbana",
-              description: "Confeccionada a mano con acabados duraderos y actitud callejera única.",
-              meta: "Edición limitada",
-              href: "#home",
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-redhead-girl-wearing-trendy-clothes-with-wireless-headphones-holding-takeaway-coffee-outside-cafe_613910-17706.jpg",
-              imageAlt: "Portrait of a redhead girl wearing trendy clothes with wireless headphones holding takeaway coffee outside the cafe."
-            },
-            {
-              title: "Polera Oversize VIBE",
-              description: "Algodón cien por ciento orgánico con corte holgado y diseño minimalista.",
-              meta: "100% orgánico",
-              href: "#home",
-              imageSrc: "https://img.b2bpic.net/free-photo/upset-european-man-white-shirt-with-tattooed-arms-sitting-outdoors_181624-59916.jpg",
-              imageAlt: "Upset European man in a white shirt with tattooed arms sitting outdoors"
-            },
-            {
-              title: "Gorros y Accesorios Street",
-              description: "Detalles artesanales que completan tu estilo urbano diario con autenticidad.",
-              meta: "Diseño exclusivo",
-              href: "#home",
-              imageSrc: "https://img.b2bpic.net/free-photo/stylish-casual-hipster-girl-cap-jeans-wear-against-large-graffiti-wall_627829-7731.jpg",
-              imageAlt: "Stylish casual hipster girl in cap and jeans wear against large graffiti wall"
-            },
-            {
-              title: "Colección Edición Arte",
-              description: "Piezas únicas pintadas a mano inspiradas en el arte urbano contemporáneo.",
-              meta: "12+ diseños",
-              href: "#home",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-stylish-skateboarder-black-hoodie-cap-sits-ramp-skatepark-summer-time_613910-20869.jpg",
-              imageAlt: "Young stylish skateboarder in a black hoodie and cap sits on the ramp in the skatepark in the summer time"
-            },
-            {
-              title: "Conjuntos Urbanos Unisex",
-              description: "Prendas cómodas con estilo propio y materiales de alta calidad artesanal.",
-              meta: "Estilo propio",
-              href: "#home",
-              imageSrc: "https://img.b2bpic.net/free-photo/modern-interracial-young-couple-wearing-sunglasses-standing-staircase-looking-each-other_23-2148151901.jpg",
-              imageAlt: "Modern interracial young couple wearing sunglasses standing on staircase looking at each other"
-            }
-          ]}
+          items={PRODUCTS}
           viewText="Ver"
         />
       </div>
