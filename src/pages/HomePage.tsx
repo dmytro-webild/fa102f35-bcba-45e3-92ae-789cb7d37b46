@@ -54,7 +54,7 @@ const FEATURED_ITEMS = [
     description: "Pantalón cargo estructurado con múltiples bolsillos tácticos y ajuste personalizado.",
     meta: "Resistencia & Estilo",
     href: "#productos",
-    imageSrc: "https://img.b2bpic.net/free-photo/fine-art_1122-2028.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/fine-art_1122-2028.jpg?_wi=1",
     imageAlt: "Pantalón Cargo Streetwear VIBE GUA"
   }
 ];
@@ -80,7 +80,7 @@ export default function HomePage() {
               label: "Clientes"
             }
           ]}
-          imageSrc="https://img.b2bpic.net/free-photo/fine-art_1122-2028.jpg"
+          imageSrc="https://img.b2bpic.net/free-photo/fine-art_1122-2028.jpg?_wi=2"
           imageAlt="colorful patterned headwrap"
           primaryButton={{
             text: "Comprar ropa",
