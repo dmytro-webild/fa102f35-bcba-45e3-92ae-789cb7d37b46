@@ -5,47 +5,57 @@ import LaserFlow from "@/components/showcase/LaserFlow";
 import CardWheelSlider from "@/components/animation/CardWheelSlider";
 import NickhoRollLabel from "@/components/kit/NickhoRollLabel";
 import DitherParticles from "@/components/showcase/DitherParticles";
+import StoreCheckoutSection from "@/components/sections/store/StoreCheckoutSection";
+import ContactSection from "@/components/sections/contact/ContactSection";
 
-const PRODUCTS = [
+const FEATURED_ITEMS = [
   {
     title: "Chaqueta Denim Urbana",
     description: "Confeccionada a mano con acabados duraderos y actitud callejera única.",
     meta: "Edición limitada",
-    href: "#home",
+    href: "#productos",
     imageSrc: "https://img.b2bpic.net/free-photo/portrait-redhead-girl-wearing-trendy-clothes-with-wireless-headphones-holding-takeaway-coffee-outside-cafe_613910-17706.jpg?_wi=2",
-    imageAlt: "Portrait of a redhead girl wearing trendy clothes with wireless headphones holding takeaway coffee outside the cafe."
+    imageAlt: "Chaqueta Denim Urbana VIBE GUA"
   },
   {
     title: "Polera Oversize VIBE",
     description: "Algodón cien por ciento orgánico con corte holgado y diseño minimalista.",
     meta: "100% orgánico",
-    href: "#home",
+    href: "#productos",
     imageSrc: "https://img.b2bpic.net/free-photo/upset-european-man-white-shirt-with-tattooed-arms-sitting-outdoors_181624-59916.jpg?_wi=2",
-    imageAlt: "Upset European man in a white shirt with tattooed arms sitting outdoors"
+    imageAlt: "Polera Oversize VIBE GUA"
   },
   {
     title: "Gorros y Accesorios Street",
     description: "Detalles artesanales que completan tu estilo urbano diario con autenticidad.",
     meta: "Diseño exclusivo",
-    href: "#home",
+    href: "#productos",
     imageSrc: "https://img.b2bpic.net/free-photo/stylish-casual-hipster-girl-cap-jeans-wear-against-large-graffiti-wall_627829-7731.jpg?_wi=2",
-    imageAlt: "Stylish casual hipster girl in cap and jeans wear against large graffiti wall"
+    imageAlt: "Gorros y Accesorios Street VIBE GUA"
   },
   {
     title: "Colección Edición Arte",
     description: "Piezas únicas pintadas a mano inspiradas en el arte urbano contemporáneo.",
     meta: "12+ diseños",
-    href: "#home",
+    href: "#productos",
     imageSrc: "https://img.b2bpic.net/free-photo/young-stylish-skateboarder-black-hoodie-cap-sits-ramp-skatepark-summer-time_613910-20869.jpg?_wi=2",
-    imageAlt: "Young stylish skateboarder in a black hoodie and cap sits on the ramp in the skatepark in the summer time"
+    imageAlt: "Colección Edición Arte VIBE GUA"
   },
   {
     title: "Conjuntos Urbanos Unisex",
     description: "Prendas cómodas con estilo propio y materiales de alta calidad artesanal.",
     meta: "Estilo propio",
-    href: "#home",
+    href: "#productos",
     imageSrc: "https://img.b2bpic.net/free-photo/modern-interracial-young-couple-wearing-sunglasses-standing-staircase-looking-each-other_23-2148151901.jpg?_wi=2",
-    imageAlt: "Modern interracial young couple wearing sunglasses standing on staircase looking at each other"
+    imageAlt: "Conjuntos Urbanos Unisex VIBE GUA"
+  },
+  {
+    title: "Pantalón Cargo Streetwear",
+    description: "Pantalón cargo estructurado con múltiples bolsillos tácticos y ajuste personalizado.",
+    meta: "Resistencia & Estilo",
+    href: "#productos",
+    imageSrc: "https://img.b2bpic.net/free-photo/fine-art_1122-2028.jpg",
+    imageAlt: "Pantalón Cargo Streetwear VIBE GUA"
   }
 ];
 
@@ -73,8 +83,8 @@ export default function HomePage() {
           imageSrc="https://img.b2bpic.net/free-photo/fine-art_1122-2028.jpg"
           imageAlt="colorful patterned headwrap"
           primaryButton={{
-            text: "Explorar ropa",
-            href: "#services"
+            text: "Comprar ropa",
+            href: "#productos"
           }}
           secondaryButton={{
             text: "Preguntas",
@@ -94,8 +104,8 @@ export default function HomePage() {
                     Explora nuestras prendas con actitud. El haz de luz resalta la artesanía y el diseño exclusivo confeccionado en nuestros talleres locales.
                   </p>
                   <div className="pt-2">
-                    <a href="#card-wheel" className="btn-primary inline-flex">
-                      <NickhoRollLabel text="Ver colección" />
+                    <a href="#productos" className="btn-primary inline-flex">
+                      <NickhoRollLabel text="Comprar colección" />
                     </a>
                   </div>
                 </div>
@@ -122,15 +132,20 @@ export default function HomePage() {
               Desliza las tarjetas en círculo para descubrir los diseños exclusivos de VIBE GUA.
             </p>
           </div>
-          <CardWheelSlider items={PRODUCTS} />
+          <CardWheelSlider items={FEATURED_ITEMS} />
         </section>
+      </div>
+
+      {/* Main Store & Payment Form Section */}
+      <div id="tienda" data-webild-section="StoreCheckoutSection" data-webild-section-id="StoreCheckoutSection-1" data-section="tienda">
+        <StoreCheckoutSection />
       </div>
 
       <div id="services" data-webild-section="FeaturesRideAlongRows" data-webild-section-id="FeaturesRideAlongRows-1" data-section="services" data-scene>
         <FeaturesRideAlongRows
           title="Vive la esencia de VIBE GUA"
-          items={PRODUCTS}
-          viewText="Ver"
+          items={FEATURED_ITEMS}
+          viewText="Comprar"
         />
       </div>
 
@@ -152,11 +167,16 @@ export default function HomePage() {
               description: "Sí, aceptamos cambios dentro de los primeros 15 días posteriores a la compra."
             },
             {
-              title: "¿Qué materiales utilizan en las prendas?",
-              description: "Trabajamos con materiales 100% orgánicos y técnicas artesanales de confección."
+              title: "¿Qué métodos de pago aceptan?",
+              description: "Aceptamos tarjeta de crédito/débito, Bizum, transferencia bancaria y PayPal a través de nuestro formulario de pago seguro."
             }
           ]}
         />
+      </div>
+
+      {/* Direct Contact Form Section */}
+      <div id="contacto-section" data-webild-section="ContactSection" data-webild-section-id="ContactSection-1" data-section="contacto-section">
+        <ContactSection />
       </div>
     </>
   );
