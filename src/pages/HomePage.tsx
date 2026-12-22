@@ -7,6 +7,7 @@ import NickhoRollLabel from "@/components/kit/NickhoRollLabel";
 import DitherParticles from "@/components/showcase/DitherParticles";
 import StoreCheckoutSection from "@/components/sections/store/StoreCheckoutSection";
 import ContactSection from "@/components/sections/contact/ContactSection";
+import NewsletterDropsSection from "@/components/sections/newsletter/NewsletterDropsSection";
 
 const FEATURED_ITEMS = [
   {
@@ -153,6 +154,11 @@ export default function HomePage() {
           items={FEATURED_ITEMS}
           viewText="Comprar"
         />
+      </div>
+
+      {/* Drops & Discounts Newsletter Subscription Section */}
+      <div id="registro-drops" data-webild-section="NewsletterDropsSection" data-webild-section-id="NewsletterDropsSection-1" data-section="registro-drops">
+        <NewsletterDropsSection />
       </div>
 
       <div id="faq-highlight-rows" data-webild-section="FaqHighlightRows" data-webild-section-id="FaqHighlightRows-1" data-section="faq-highlight-rows">
