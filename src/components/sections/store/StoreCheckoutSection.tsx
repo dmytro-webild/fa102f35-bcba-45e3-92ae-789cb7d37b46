@@ -59,7 +59,7 @@ const STORE_PRODUCTS: Product[] = [
         label: "Prenda • Vista Frontal"
       },
       {
-        src: "https://img.b2bpic.net/free-photo/back-view-fit-body-younf-motocyclist-wears-helmet-black-longsleeve-henley-shirt-club-denim-jacket-with-his-hands-up_346278-974.jpg",
+        src: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797919298335-0qoxkdeu.png",
         alt: "Back view on fit body of younf motocyclist wears helmet, black longsleeve henley shirt and club denim jacket with his ha",
         type: "product",
         label: "Prenda • Vista Posterior"
