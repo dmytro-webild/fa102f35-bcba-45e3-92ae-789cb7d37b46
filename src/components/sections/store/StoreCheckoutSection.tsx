@@ -264,7 +264,7 @@ const STORE_PRODUCTS: Product[] = [
         label: "Prenda • Vista Frontal"
       },
       {
-        src: "https://img.b2bpic.net/free-photo/portrait-redhead-girl-wearing-trendy-clothes-with-wireless-headphones-holding-takeaway-coffee-outside-cafe_613910-17706.jpg?_wi=2",
+        src: "https://images.pexels.com/photos/8133993/pexels-photo-8133993.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=8133993",
         alt: "cargo pants tactical pocket detail metal buckle",
         type: "product",
         label: "Prenda • Detalle Bolsillos"
