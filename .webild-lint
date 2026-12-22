@@ -1,0 +1,6 @@
+src/components/Layout.tsx
+src/components/sections/faq/FaqHighlightRows.tsx
+src/components/sections/features/FeaturesRideAlongRows.tsx
+src/components/sections/footer/FooterColumnLines.tsx
+src/components/sections/hero/HeroStatsTakeover.tsx
+src/pages/HomePage.tsx
