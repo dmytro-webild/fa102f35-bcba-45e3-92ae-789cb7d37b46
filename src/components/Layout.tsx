@@ -14,17 +14,25 @@ export default function Layout() {
               href: "#home"
             },
             {
-              name: "Colección",
-              href: "#services"
+              name: "Tienda",
+              href: "#productos"
+            },
+            {
+              name: "Formulario de Pago",
+              href: "#checkout-form"
             },
             {
               name: "Preguntas Frecuentes",
               href: "#faq-highlight-rows"
+            },
+            {
+              name: "Contacto",
+              href: "#contacto"
             }
           ]}
           cta={{
-            text: "Ver Colección »",
-            href: "#services"
+            text: "Ir a la Tienda »",
+            href: "#productos"
           }}
           socials={[
             {
@@ -53,8 +61,12 @@ export default function Layout() {
                   href: "#home"
                 },
                 {
-                  text: "Esencia y Estilo",
-                  href: "#services"
+                  text: "Tienda & Productos",
+                  href: "#productos"
+                },
+                {
+                  text: "Formulario de Pago",
+                  href: "#checkout-form"
                 },
                 {
                   text: "Preguntas Frecuentes",
@@ -80,15 +92,15 @@ export default function Layout() {
               ]
             },
             {
-              title: "Contacto",
+              title: "Contacto Directo",
               links: [
                 {
-                  text: "hola@vibegua.com",
-                  href: "mailto:hola@vibegua.com"
+                  text: "VIBEGUA@icloud.com",
+                  href: "mailto:VIBEGUA@icloud.com"
                 },
                 {
-                  text: "Call us",
-                  href: "#faq-highlight-rows"
+                  text: "Escribir un Mensaje",
+                  href: "#contacto"
                 }
               ]
             }
