@@ -12,6 +12,8 @@ type Product = {
   id: string;
   title: string;
   meta: string;
+  price?: string;
+  numericPrice?: number;
   description: string;
   imageSrc: string;
   imageAlt: string;
@@ -132,7 +134,12 @@ export default function StoreCheckoutSection() {
                       alt={product.imageAlt}
                       className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
                     />
-                    <span className="absolute top-3 right-3 bg-background/90 text-accent font-serif text-xs px-2.5 py-1 rounded-[var(--radius)] border border-accent/20 uppercase tracking-wider font-bold">
+                    {product.price && (
+                      <span className="absolute top-3 left-3 bg-accent text-accent-foreground font-serif text-sm font-bold px-3 py-1 rounded-[var(--radius)] shadow-md tracking-wider">
+                        {product.price}
+                      </span>
+                    )}
+                    <span className="absolute top-3 right-3 bg-background/90 text-foreground font-serif text-xs px-2.5 py-1 rounded-[var(--radius)] border border-border uppercase tracking-wider font-bold">
                       {product.meta}
                     </span>
                   </div>
@@ -142,6 +149,11 @@ export default function StoreCheckoutSection() {
                       <h3 className="text-[length:var(--text-h3)] font-serif uppercase text-foreground leading-tight">
                         {product.title}
                       </h3>
+                      {product.price && (
+                        <span className="text-xl font-bold font-serif text-accent shrink-0 whitespace-nowrap">
+                          {product.price}
+                        </span>
+                      )}
                     </div>
 
                     <p className="text-muted-foreground text-[length:var(--text-small)] line-clamp-2 leading-relaxed">
@@ -172,7 +184,7 @@ export default function StoreCheckoutSection() {
                     )}
                   >
                     <ShoppingBag className="w-4 h-4" />
-                    <NickhoRollLabel text={isSelected ? "Seleccionado para Pago" : "Comprar Ahora"} />
+                    <NickhoRollLabel text={isSelected ? (product.price ? `Seleccionado (${product.price})` : "Seleccionado") : (product.price ? `Comprar • ${product.price}` : "Comprar")} />
                   </button>
                 </div>
               </div>
@@ -268,6 +280,9 @@ export default function StoreCheckoutSection() {
                     <div>
                       <h5 className="font-serif text-foreground uppercase text-base">{selectedProduct.title}</h5>
                       <p className="text-xs text-muted-foreground">{selectedProduct.meta}</p>
+                      {selectedProduct.price && (
+                        <p className="text-xs font-bold font-serif text-accent mt-0.5">Precio unitario: {selectedProduct.price}</p>
+                      )}
                     </div>
                   </div>
 
@@ -311,6 +326,16 @@ export default function StoreCheckoutSection() {
                         </button>
                       </div>
                     </div>
+
+                    {/* Calculated Total Price */}
+                    {selectedProduct.numericPrice ? (
+                      <div className="text-right pl-2 border-l border-border/60">
+                        <span className="text-[10px] text-muted-foreground uppercase font-serif tracking-wider block">Total Pedido:</span>
+                        <span className="text-base font-bold font-serif text-accent">
+                          {(selectedProduct.numericPrice * quantity).toLocaleString('es-ES', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} €
+                        </span>
+                      </div>
+                    ) : null}
                   </div>
                 </div>
 
@@ -319,6 +344,8 @@ export default function StoreCheckoutSection() {
                 <input type="hidden" name="producto_id" value={selectedProduct.id} />
                 <input type="hidden" name="talla_seleccionada" value={selectedSize} />
                 <input type="hidden" name="cantidad_pedida" value={String(quantity)} />
+                <input type="hidden" name="precio_unidad" value={selectedProduct.price || "Consultar"} />
+                <input type="hidden" name="precio_total" value={selectedProduct.numericPrice ? `${(selectedProduct.numericPrice * quantity).toFixed(2)} €` : "Consultar"} />
               </div>
 
               {/* Step 1: Customer & Shipping Details */}
