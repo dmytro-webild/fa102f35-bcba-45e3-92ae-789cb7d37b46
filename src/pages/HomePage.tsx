@@ -4,7 +4,7 @@ import FaqHighlightRows from "@/components/sections/faq/FaqHighlightRows";
 import LaserFlow from "@/components/showcase/LaserFlow";
 import CardWheelSlider from "@/components/animation/CardWheelSlider";
 import NickhoRollLabel from "@/components/kit/NickhoRollLabel";
-import Media from "@/components/kit/Media";
+import DitherParticles from "@/components/showcase/DitherParticles";
 
 const PRODUCTS = [
   {
@@ -100,7 +100,13 @@ export default function HomePage() {
                   </div>
                 </div>
                 <div className="w-full md:w-1/3 aspect-video rounded-[var(--radius-image)] overflow-hidden relative border border-border shrink-0">
-                  <Media src="https://img.b2bpic.net/free-photo/portrait-redhead-girl-wearing-trendy-clothes-with-wireless-headphones-holding-takeaway-coffee-outside-cafe_613910-17706.jpg" alt="VIBE GUA fashion" className="w-full h-full object-cover" />
+                  <DitherParticles
+                    imageSrc="https://img.b2bpic.net/free-photo/portrait-redhead-girl-wearing-trendy-clothes-with-wireless-headphones-holding-takeaway-coffee-outside-cafe_613910-17706.jpg"
+                    imageAlt="VIBE GUA fashion"
+                    dotColor="var(--primary)"
+                    backgroundColor="var(--card)"
+                    className="w-full h-full"
+                  />
                 </div>
               </div>
             </LaserFlow>

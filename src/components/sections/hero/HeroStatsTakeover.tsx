@@ -5,9 +5,9 @@ import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import NickhoRollLabel from "@/components/kit/NickhoRollLabel";
 import NickhoOdometer from "@/components/kit/NickhoOdometer";
-import Media from "@/components/kit/Media";
-import MirrorStage from "@/components/showcase/MirrorStage";
-import { HEADPHONES_URL } from "@/components/kit/headphoneModel";
+import GrainTitle from "@/components/kit/GrainTitle";
+import DottedGlobe from "@/components/showcase/DottedGlobe";
+import DitherParticles from "@/components/showcase/DitherParticles";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -24,7 +24,6 @@ const REVEAL = WIPE + WIPE_DUR * 0.45;
 const TEXT_AT = 1.75;
 const DONE_AT = 2.2;
 const LINE_DELAYS = [0.18, 0.06, 0.3, 0, 0.24, 0.12];
-const FADE_MS = 800;
 
 type Button = { text: string; href: string };
 
@@ -60,7 +59,7 @@ const HeroStatsTakeover = ({
   className,
 }: HeroStatsTakeoverProps) => {
   const sectionRef = useRef<HTMLElement>(null);
-  const colourRef = useRef<HTMLImageElement>(null);
+  const headingRef = useRef<HTMLHeadingElement>(null);
   const reduce = Boolean(useReducedMotion());
   const lenis = useLenis();
   const play = loader && !reduce;
@@ -117,50 +116,6 @@ const HeroStatsTakeover = ({
     return () => window.clearInterval(id);
   }, [highlight?.date]);
 
-  useEffect(() => {
-    const section = sectionRef.current;
-    const layer = colourRef.current;
-    if (!section || !layer || reduce) return;
-    const query = window.matchMedia("(hover: hover) and (min-width: 880px)");
-    let points: { x: number; y: number; t: number }[] = [];
-    let frame = 0;
-    const empty = "linear-gradient(transparent, transparent)";
-    const paint = () => {
-      const now = performance.now();
-      points = points.filter((p) => now - p.t < FADE_MS);
-      const mask = points.length
-        ? points
-            .map((p) => {
-              const a = Math.round((1 - (now - p.t) / FADE_MS) * 100);
-              return `radial-gradient(circle var(--brush) at ${p.x}px ${p.y}px, color-mix(in srgb, black ${a}%, transparent) 0%, transparent 100%)`;
-            })
-            .join(", ")
-        : empty;
-      layer.style.maskImage = mask;
-      layer.style.webkitMaskImage = mask;
-      frame = points.length ? requestAnimationFrame(paint) : 0;
-    };
-    const onMove = (event: PointerEvent) => {
-      if (!query.matches || event.pointerType !== "mouse") return;
-      const rect = layer.getBoundingClientRect();
-      const x = event.clientX - rect.left;
-      const y = event.clientY - rect.top;
-      const last = points[points.length - 1];
-      const now = performance.now();
-      if (last && Math.hypot(last.x - x, last.y - y) < 24 && now - last.t < 60) return;
-      points.push({ x, y, t: now });
-      if (points.length > 16) points.shift();
-      if (!frame) frame = requestAnimationFrame(paint);
-    };
-    layer.style.maskImage = empty;
-    layer.style.webkitMaskImage = empty;
-    section.addEventListener("pointermove", onMove);
-    return () => {
-      section.removeEventListener("pointermove", onMove);
-      cancelAnimationFrame(frame);
-    };
-  }, [reduce]);
-
   const rise = (delay: number) => ({
     initial: reduce ? false : { y: "110%" },
     animate: { y: "0%" },
@@ -176,32 +131,31 @@ const HeroStatsTakeover = ({
       ref={sectionRef}
       data-surface="deep"
       aria-label={ariaLabel || "Hero section"}
-      className={cn("relative flex min-h-svh flex-col overflow-hidden bg-deep text-white lg:h-svh lg:min-h-[40rem]", className)}
+      className={cn("relative flex min-h-svh flex-col overflow-hidden bg-background text-foreground lg:min-h-[44rem]", className)}
     >
-      <div className="absolute inset-0 z-0">
-        <MirrorStage
-          modelSrc={HEADPHONES_URL}
-          glow="#c4f230"
-          className="h-full w-full pointer-events-none"
-        />
-      </div>
-
       <motion.div aria-hidden="true" style={reduce ? undefined : ({ y: photoY } as unknown as MotionStyle)} className="absolute inset-0 opacity-40">
         <motion.div
           initial={reduce ? false : { scale: 1.2 }}
           animate={{ scale: 1 }}
           transition={{ duration: 1.3, ease: expoOut, delay: base }}
-          className="relative size-full [--brush:clamp(9rem,15vw,15rem)]"
+          className="relative size-full"
         >
-          <Media src={imageSrc} alt="" decoding="async" fetchPriority="high" className="absolute inset-0 size-full object-cover lg:brightness-[0.92] lg:grayscale" />
-          <Media ref={colourRef} src={imageSrc} alt="" decoding="async" className="absolute inset-0 hidden size-full object-cover lg:block" />
+          <DitherParticles
+            imageSrc={imageSrc}
+            imageAlt={imageAlt}
+            dotColor="var(--primary)"
+            backgroundColor="transparent"
+            radius={0.3}
+            wander={true}
+            className="size-full"
+          />
         </motion.div>
       </motion.div>
       {imageAlt && <p className="sr-only">{imageAlt}</p>}
 
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[linear-gradient(90deg,rgb(0_0_0/0.55)_0%,rgb(0_0_0/0.1)_45%,rgb(0_0_0/0.45)_100%),linear-gradient(0deg,rgb(0_0_0/0.55)_0%,transparent_45%)]"
+        className="pointer-events-none absolute inset-0 bg-[linear-gradient(90deg,rgb(0_0_0/0.75)_0%,rgb(0_0_0/0.3)_50%,rgb(0_0_0/0.75)_100%),linear-gradient(0deg,rgb(0_0_0/0.75)_0%,transparent_50%)]"
       />
 
       <div aria-hidden="true" className="pointer-events-none absolute inset-0">
@@ -212,27 +166,31 @@ const HeroStatsTakeover = ({
             animate={{ scaleY: 1 }}
             transition={{ duration: 1.1, ease: power3InOut, delay: base + 0.05 + delay / 2 }}
             style={{ left: `${((i + 1) * 100) / 7}%` }}
-            className={cn("absolute inset-y-0 w-px origin-top bg-white/15", (i === 1 || i === 4) && "hidden md:block")}
+            className={cn("absolute inset-y-0 w-px origin-top bg-white/10", (i === 1 || i === 4) && "hidden md:block")}
           />
         ))}
       </div>
 
-      <div className="relative mx-auto flex w-[var(--container)] flex-1 flex-col gap-[clamp(1.5rem,4vh,2.5rem)] pb-[clamp(1.5rem,5vh,3rem)] pt-[clamp(5.5rem,14vh,8rem)]">
+      <div className="relative mx-auto flex w-[var(--container)] flex-1 flex-col gap-[clamp(1.5rem,4vh,2.5rem)] pb-[clamp(2rem,5vh,3.5rem)] pt-[clamp(5.5rem,12vh,7.5rem)]">
         <div className="flex-1" />
 
-        <div className="relative flex flex-col gap-[2rem] lg:flex-row lg:items-end lg:justify-between">
-          <div className="flex min-w-0 max-w-[36rem] flex-col gap-[1.5rem]">
-            <h1 aria-label={title} className="text-balance text-[clamp(3rem,1.8rem+4vw,6.5rem)] leading-[1] [overflow-wrap:anywhere]">
-              <div aria-hidden="true">
-                {words.map((word, i) => (
-                  <div key={`${i}-${word}`} className="inline-block overflow-hidden align-top">
-                    <motion.div {...rise(textAt + 0.2 + i * 0.05)} className="whitespace-pre">
-                      {`${word}${i < words.length - 1 ? " " : ""}`}
-                    </motion.div>
-                  </div>
-                ))}
-              </div>
-            </h1>
+        <div className="relative flex flex-col gap-[2.5rem] lg:flex-row lg:items-center lg:justify-between">
+          <div className="flex min-w-0 max-w-[34rem] flex-col gap-[1.5rem] z-10">
+            <div className="relative">
+              <h1 ref={headingRef} aria-label={title} className="text-balance text-[clamp(3rem,1.8rem+4vw,6.5rem)] font-serif leading-[1] [overflow-wrap:anywhere] relative z-10">
+                <div aria-hidden="true">
+                  {words.map((word, i) => (
+                    <div key={`${i}-${word}`} className="inline-block overflow-hidden align-top">
+                      <motion.div {...rise(textAt + 0.2 + i * 0.05)} className="whitespace-pre">
+                        {`${word}${i < words.length - 1 ? " " : ""}`}
+                      </motion.div>
+                    </div>
+                  ))}
+                </div>
+              </h1>
+              <GrainTitle titleRef={headingRef} text={title} />
+            </div>
+
             {description && (
               <div className="overflow-hidden">
                 <motion.p {...rise(textAt + 0.3)} className="text-pretty text-[length:var(--text-body)] leading-[1.4] text-white/85">
@@ -261,17 +219,29 @@ const HeroStatsTakeover = ({
             )}
           </div>
 
+          <div className="w-full max-w-[24rem] md:max-w-[28rem] lg:max-w-[30rem] mx-auto lg:mx-0 shrink-0 z-10 flex flex-col items-center justify-center">
+            <DottedGlobe
+              surfaceColor="var(--card)"
+              dotColor="var(--primary)"
+              markerColor="var(--accent)"
+              className="w-full aspect-square max-w-[340px] md:max-w-[400px]"
+              ariaLabel="Globo terráqueo interactivo VIBE GUA"
+            />
+          </div>
+        </div>
+
+        <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 pt-4 border-t border-white/10 z-10">
           {shown.length > 0 && (
-            <ul className="grid shrink-0 grid-cols-3 gap-[clamp(1rem,2.5vw,2.5rem)] lg:text-right">
+            <ul className="grid flex-1 grid-cols-3 gap-[clamp(1rem,2.5vw,2.5rem)]">
               {shown.map((stat, i) => (
-                <li key={`${i}-${stat.label}`} className="flex min-w-0 flex-col lg:items-end">
+                <li key={`${i}-${stat.label}`} className="flex min-w-0 flex-col">
                   <NickhoOdometer
                     value={stat.value}
                     delay={textAt + i * 0.12}
                     duration={1.2}
                     ease={power3Out}
                     stagger={0.07}
-                    className="font-[family-name:var(--font-heading)] text-[clamp(2rem,1.2rem+2.6vw,4rem)] uppercase"
+                    className="font-[family-name:var(--font-heading)] text-[clamp(2rem,1.2rem+2.6vw,4rem)] uppercase text-primary"
                   />
                   <div className="overflow-hidden">
                     <motion.p {...rise(textAt + 0.15 + i * 0.12)} className="text-[length:var(--text-small)] leading-[1.4] text-white/80">
