@@ -60,7 +60,7 @@ const FEATURED_ITEMS = [
     meta: "Resistencia & Estilo",
     price: "59,90 €",
     href: "#productos",
-    imageSrc: "https://img.b2bpic.net/free-photo/fine-art_1122-2028.jpg?_wi=1",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920465355-hfkjyzkj.png?_wi=1",
     imageAlt: "Pantalón Cargo Streetwear VIBE GUA"
   }
 ];
@@ -86,7 +86,7 @@ export default function HomePage() {
               label: "Clientes"
             }
           ]}
-          imageSrc="https://img.b2bpic.net/free-photo/fine-art_1122-2028.jpg?_wi=2"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920465355-hfkjyzkj.png?_wi=2"
           imageAlt="colorful patterned headwrap"
           primaryButton={{
             text: "Comprar ropa",
@@ -117,7 +117,7 @@ export default function HomePage() {
                 </div>
                 <div className="w-full md:w-1/3 aspect-video rounded-[var(--radius-image)] overflow-hidden relative border border-border shrink-0">
                   <DitherParticles
-                    imageSrc="https://img.b2bpic.net/free-photo/portrait-redhead-girl-wearing-trendy-clothes-with-wireless-headphones-holding-takeaway-coffee-outside-cafe_613910-17706.jpg?_wi=3"
+                    imageSrc="https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920594693-6z8tutdh.png"
                     imageAlt="VIBE GUA fashion"
                     dotColor="var(--primary)"
                     backgroundColor="var(--card)"
