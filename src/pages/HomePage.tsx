@@ -14,7 +14,7 @@ const FEATURED_ITEMS = [
     title: "Chaqueta Denim Urbana",
     description: "Confeccionada a mano con acabados duraderos y actitud callejera única.",
     meta: "Edición limitada",
-    price: "89,90 €",
+    price: "39.99 us",
     href: "#productos",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797918938460-uqiinf1e.png",
     imageAlt: "Chaqueta Denim Urbana VIBE GUA"
@@ -23,7 +23,7 @@ const FEATURED_ITEMS = [
     title: "Polera Oversize VIBE",
     description: "Algodón cien por ciento orgánico con corte holgado y diseño minimalista.",
     meta: "100% orgánico",
-    price: "34,90 €",
+    price: "39.99 us",
     href: "#productos",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920408398-3o2510as.png",
     imageAlt: "Polera Oversize VIBE GUA"
@@ -32,7 +32,7 @@ const FEATURED_ITEMS = [
     title: "Gorros y Accesorios Street",
     description: "Detalles artesanales que completan tu estilo urbano diario con autenticidad.",
     meta: "Diseño exclusivo",
-    price: "24,90 €",
+    price: "39.99 us",
     href: "#productos",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920427087-ouxfw2uu.png",
     imageAlt: "Gorros y Accesorios Street VIBE GUA"
@@ -41,7 +41,7 @@ const FEATURED_ITEMS = [
     title: "Colección Edición Arte",
     description: "Piezas únicas pintadas a mano inspiradas en el arte urbano contemporáneo.",
     meta: "12+ diseños",
-    price: "99,90 €",
+    price: "39.99 us",
     href: "#productos",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920876143-0hboqp7r.png",
     imageAlt: "Colección Edición Arte VIBE GUA"
@@ -50,7 +50,7 @@ const FEATURED_ITEMS = [
     title: "Conjuntos Urbanos Unisex",
     description: "Prendas cómodas con estilo propio y materiales de alta calidad artesanal.",
     meta: "Estilo propio",
-    price: "79,90 €",
+    price: "39.99 us ",
     href: "#productos",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920487022-wj5vjdbo.png",
     imageAlt: "Conjuntos Urbanos Unisex VIBE GUA"
@@ -59,7 +59,7 @@ const FEATURED_ITEMS = [
     title: "Pantalón Cargo Streetwear",
     description: "Pantalón cargo estructurado con múltiples bolsillos tácticos y ajuste personalizado.",
     meta: "Resistencia & Estilo",
-    price: "59,90 €",
+    price: "39.99 us ",
     href: "#productos",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920512296-z1lhnuh3.png",
     imageAlt: "Pantalón Cargo Streetwear VIBE GUA"

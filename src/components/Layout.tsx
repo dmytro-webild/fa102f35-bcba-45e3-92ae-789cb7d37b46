@@ -86,15 +86,15 @@ export default function Layout() {
               title: "Redes Sociales",
               links: [
                 {
-                  text: "Instagram",
+                  text: "Instagram vibegua",
                   href: "#"
                 },
                 {
-                  text: "Facebook",
+                  text: "Facebook vibegua",
                   href: "#"
                 },
                 {
-                  text: "TikTok",
+                  text: "TikTok   vibegua",
                   href: "#"
                 }
               ]
@@ -103,11 +103,11 @@ export default function Layout() {
               title: "Contacto Directo",
               links: [
                 {
-                  text: "VIBEGUA@icloud.com",
+                  text: "vibegua@icloud.com",
                   href: "mailto:VIBEGUA@icloud.com"
                 },
                 {
-                  text: "Escribir un Mensaje",
+                  text: "Escribir un Mensaje +1305 345 7818",
                   href: "#contacto"
                 }
               ]
