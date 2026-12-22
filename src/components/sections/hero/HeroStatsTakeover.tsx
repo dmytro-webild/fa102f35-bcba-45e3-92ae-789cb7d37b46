@@ -6,6 +6,8 @@ import { twMerge } from "tailwind-merge";
 import NickhoRollLabel from "@/components/kit/NickhoRollLabel";
 import NickhoOdometer from "@/components/kit/NickhoOdometer";
 import Media from "@/components/kit/Media";
+import MirrorStage from "@/components/showcase/MirrorStage";
+import { HEADPHONES_URL } from "@/components/kit/headphoneModel";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -176,7 +178,15 @@ const HeroStatsTakeover = ({
       aria-label={ariaLabel || "Hero section"}
       className={cn("relative flex min-h-svh flex-col overflow-hidden bg-deep text-white lg:h-svh lg:min-h-[40rem]", className)}
     >
-      <motion.div aria-hidden="true" style={reduce ? undefined : ({ y: photoY } as unknown as MotionStyle)} className="absolute inset-0">
+      <div className="absolute inset-0 z-0">
+        <MirrorStage
+          modelSrc={HEADPHONES_URL}
+          glow="#c4f230"
+          className="h-full w-full pointer-events-none"
+        />
+      </div>
+
+      <motion.div aria-hidden="true" style={reduce ? undefined : ({ y: photoY } as unknown as MotionStyle)} className="absolute inset-0 opacity-40">
         <motion.div
           initial={reduce ? false : { scale: 1.2 }}
           animate={{ scale: 1 }}
