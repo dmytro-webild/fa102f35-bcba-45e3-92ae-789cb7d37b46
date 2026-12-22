@@ -12,7 +12,7 @@ const PRODUCTS = [
     description: "Confeccionada a mano con acabados duraderos y actitud callejera única.",
     meta: "Edición limitada",
     href: "#home",
-    imageSrc: "https://img.b2bpic.net/free-photo/portrait-redhead-girl-wearing-trendy-clothes-with-wireless-headphones-holding-takeaway-coffee-outside-cafe_613910-17706.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/portrait-redhead-girl-wearing-trendy-clothes-with-wireless-headphones-holding-takeaway-coffee-outside-cafe_613910-17706.jpg?_wi=2",
     imageAlt: "Portrait of a redhead girl wearing trendy clothes with wireless headphones holding takeaway coffee outside the cafe."
   },
   {
@@ -20,7 +20,7 @@ const PRODUCTS = [
     description: "Algodón cien por ciento orgánico con corte holgado y diseño minimalista.",
     meta: "100% orgánico",
     href: "#home",
-    imageSrc: "https://img.b2bpic.net/free-photo/upset-european-man-white-shirt-with-tattooed-arms-sitting-outdoors_181624-59916.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/upset-european-man-white-shirt-with-tattooed-arms-sitting-outdoors_181624-59916.jpg?_wi=2",
     imageAlt: "Upset European man in a white shirt with tattooed arms sitting outdoors"
   },
   {
@@ -28,7 +28,7 @@ const PRODUCTS = [
     description: "Detalles artesanales que completan tu estilo urbano diario con autenticidad.",
     meta: "Diseño exclusivo",
     href: "#home",
-    imageSrc: "https://img.b2bpic.net/free-photo/stylish-casual-hipster-girl-cap-jeans-wear-against-large-graffiti-wall_627829-7731.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/stylish-casual-hipster-girl-cap-jeans-wear-against-large-graffiti-wall_627829-7731.jpg?_wi=2",
     imageAlt: "Stylish casual hipster girl in cap and jeans wear against large graffiti wall"
   },
   {
@@ -36,7 +36,7 @@ const PRODUCTS = [
     description: "Piezas únicas pintadas a mano inspiradas en el arte urbano contemporáneo.",
     meta: "12+ diseños",
     href: "#home",
-    imageSrc: "https://img.b2bpic.net/free-photo/young-stylish-skateboarder-black-hoodie-cap-sits-ramp-skatepark-summer-time_613910-20869.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/young-stylish-skateboarder-black-hoodie-cap-sits-ramp-skatepark-summer-time_613910-20869.jpg?_wi=2",
     imageAlt: "Young stylish skateboarder in a black hoodie and cap sits on the ramp in the skatepark in the summer time"
   },
   {
@@ -44,7 +44,7 @@ const PRODUCTS = [
     description: "Prendas cómodas con estilo propio y materiales de alta calidad artesanal.",
     meta: "Estilo propio",
     href: "#home",
-    imageSrc: "https://img.b2bpic.net/free-photo/modern-interracial-young-couple-wearing-sunglasses-standing-staircase-looking-each-other_23-2148151901.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/modern-interracial-young-couple-wearing-sunglasses-standing-staircase-looking-each-other_23-2148151901.jpg?_wi=2",
     imageAlt: "Modern interracial young couple wearing sunglasses standing on staircase looking at each other"
   }
 ];
@@ -101,7 +101,7 @@ export default function HomePage() {
                 </div>
                 <div className="w-full md:w-1/3 aspect-video rounded-[var(--radius-image)] overflow-hidden relative border border-border shrink-0">
                   <DitherParticles
-                    imageSrc="https://img.b2bpic.net/free-photo/portrait-redhead-girl-wearing-trendy-clothes-with-wireless-headphones-holding-takeaway-coffee-outside-cafe_613910-17706.jpg"
+                    imageSrc="https://img.b2bpic.net/free-photo/portrait-redhead-girl-wearing-trendy-clothes-with-wireless-headphones-holding-takeaway-coffee-outside-cafe_613910-17706.jpg?_wi=3"
                     imageAlt="VIBE GUA fashion"
                     dotColor="var(--primary)"
                     backgroundColor="var(--card)"
