@@ -11,7 +11,7 @@ import NewsletterDropsSection from "@/components/sections/newsletter/NewsletterD
 
 const FEATURED_ITEMS = [
   {
-    title: "Chaqueta Denim Urbana",
+    title: "especial drop 001 t black/white ",
     description: "Confeccionada a mano con acabados duraderos y actitud callejera única.",
     meta: "Edición limitada",
     price: "39.99 us",
@@ -20,7 +20,7 @@ const FEATURED_ITEMS = [
     imageAlt: "Chaqueta Denim Urbana VIBE GUA"
   },
   {
-    title: "Polera Oversize VIBE",
+    title: "sky blue white ",
     description: "Algodón cien por ciento orgánico con corte holgado y diseño minimalista.",
     meta: "100% orgánico",
     price: "39.99 us",
@@ -29,7 +29,7 @@ const FEATURED_ITEMS = [
     imageAlt: "Polera Oversize VIBE GUA"
   },
   {
-    title: "Gorros y Accesorios Street",
+    title: "gray white ",
     description: "Detalles artesanales que completan tu estilo urbano diario con autenticidad.",
     meta: "Diseño exclusivo",
     price: "39.99 us",
@@ -38,7 +38,7 @@ const FEATURED_ITEMS = [
     imageAlt: "Gorros y Accesorios Street VIBE GUA"
   },
   {
-    title: "Colección Edición Arte",
+    title: "darck green white ",
     description: "Piezas únicas pintadas a mano inspiradas en el arte urbano contemporáneo.",
     meta: "12+ diseños",
     price: "39.99 us",
@@ -47,7 +47,7 @@ const FEATURED_ITEMS = [
     imageAlt: "Colección Edición Arte VIBE GUA"
   },
   {
-    title: "Conjuntos Urbanos Unisex",
+    title: "pastel pink white ",
     description: "Prendas cómodas con estilo propio y materiales de alta calidad artesanal.",
     meta: "Estilo propio",
     price: "39.99 us ",
@@ -56,7 +56,7 @@ const FEATURED_ITEMS = [
     imageAlt: "Conjuntos Urbanos Unisex VIBE GUA"
   },
   {
-    title: "Pantalón Cargo Streetwear",
+    title: "red white ",
     description: "Pantalón cargo estructurado con múltiples bolsillos tácticos y ajuste personalizado.",
     meta: "Resistencia & Estilo",
     price: "39.99 us ",
