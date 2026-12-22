@@ -18,6 +18,10 @@ export default function Layout() {
               href: "#productos"
             },
             {
+              name: "Registro Drops",
+              href: "#registro-drops"
+            },
+            {
               name: "Formulario de Pago",
               href: "#checkout-form"
             },
@@ -63,6 +67,10 @@ export default function Layout() {
                 {
                   text: "Tienda & Productos",
                   href: "#productos"
+                },
+                {
+                  text: "Registro & Drops VIP",
+                  href: "#registro-drops"
                 },
                 {
                   text: "Formulario de Pago",
