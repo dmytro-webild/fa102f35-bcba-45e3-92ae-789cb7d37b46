@@ -9,7 +9,7 @@ import Media from "@/components/kit/Media";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
-type Row = { title: string; description?: string; meta?: string; href?: string; imageSrc?: string; imageAlt?: string };
+type Row = { title: string; description?: string; meta?: string; price?: string; href?: string; imageSrc?: string; imageAlt?: string };
 
 type FeaturesRideAlongRowsProps = {
   title: string;
@@ -38,10 +38,17 @@ const FeaturesRideAlongRows = ({ title, items, viewText = "View", ariaLabel, cla
               const body = (
                 <div className="flex flex-col gap-[0.5rem] pb-[1rem] pt-[clamp(1.5rem,2.5vw,2rem)] lg:flex-row lg:items-end lg:justify-between lg:gap-[var(--gap)]">
                   <div className="flex min-w-0 flex-col gap-[0.375rem]">
-                    <h3 className="text-[length:var(--text-h3)] leading-[1] [overflow-wrap:anywhere]">{item.title}</h3>
+                    <div className="flex items-center gap-3">
+                      <h3 className="text-[length:var(--text-h3)] leading-[1] [overflow-wrap:anywhere]">{item.title}</h3>
+                      {item.price && (
+                        <span className="text-accent font-serif font-bold text-lg leading-none">{item.price}</span>
+                      )}
+                    </div>
                     {item.description && <p className="text-[length:var(--text-small)] leading-[1.4]">{item.description}</p>}
                   </div>
-                  {item.meta && <p className="shrink-0 whitespace-nowrap text-[length:var(--text-small)] leading-[1.4] tabular-nums">{item.meta}</p>}
+                  <div className="flex items-center gap-4 shrink-0">
+                    {item.meta && <p className="whitespace-nowrap text-[length:var(--text-small)] leading-[1.4] tabular-nums">{item.meta}</p>}
+                  </div>
                 </div>
               );
               return (

@@ -42,11 +42,11 @@ export interface CardWheelSliderProps {
 }
 
 const DEFAULT_ITEMS: CardWheelSliderItem[] = [
-  { title: "Chaqueta Denim Urbana", description: "Confeccionada a mano con acabados duraderos y actitud callejera única.", imageSrc: "https://img.b2bpic.net/free-photo/portrait-redhead-girl-wearing-trendy-clothes-with-wireless-headphones-holding-takeaway-coffee-outside-cafe_613910-17706.jpg?_wi=1" },
-  { title: "Polera Oversize VIBE", description: "Algodón cien por ciento orgánico con corte holgado y diseño minimalista.", imageSrc: "https://img.b2bpic.net/free-photo/upset-european-man-white-shirt-with-tattooed-arms-sitting-outdoors_181624-59916.jpg?_wi=1" },
-  { title: "Gorros y Accesorios Street", description: "Detalles artesanales que completan tu estilo urbano diario con autenticidad.", imageSrc: "https://img.b2bpic.net/free-photo/stylish-casual-hipster-girl-cap-jeans-wear-against-large-graffiti-wall_627829-7731.jpg?_wi=1" },
-  { title: "Colección Edición Arte", description: "Piezas únicas pintadas a mano inspiradas en el arte urbano contemporáneo.", imageSrc: "https://img.b2bpic.net/free-photo/young-stylish-skateboarder-black-hoodie-cap-sits-ramp-skatepark-summer-time_613910-20869.jpg?_wi=1" },
-  { title: "Conjuntos Urbanos Unisex", description: "Prendas cómodas con estilo propio y materiales de alta calidad artesanal.", imageSrc: "https://img.b2bpic.net/free-photo/modern-interracial-young-couple-wearing-sunglasses-standing-staircase-looking-each-other_23-2148151901.jpg?_wi=1" },
+  { title: "Chaqueta Denim Urbana", description: "Confeccionada a mano con acabados duraderos y actitud callejera única.", price: "89,90 €", imageSrc: "https://img.b2bpic.net/free-photo/portrait-redhead-girl-wearing-trendy-clothes-with-wireless-headphones-holding-takeaway-coffee-outside-cafe_613910-17706.jpg?_wi=1" },
+  { title: "Polera Oversize VIBE", description: "Algodón cien por ciento orgánico con corte holgado y diseño minimalista.", price: "34,90 €", imageSrc: "https://img.b2bpic.net/free-photo/upset-european-man-white-shirt-with-tattooed-arms-sitting-outdoors_181624-59916.jpg?_wi=1" },
+  { title: "Gorros y Accesorios Street", description: "Detalles artesanales que completan tu estilo urbano diario con autenticidad.", price: "24,90 €", imageSrc: "https://img.b2bpic.net/free-photo/stylish-casual-hipster-girl-cap-jeans-wear-against-large-graffiti-wall_627829-7731.jpg?_wi=1" },
+  { title: "Colección Edición Arte", description: "Piezas únicas pintadas a mano inspiradas en el arte urbano contemporáneo.", price: "99,90 €", imageSrc: "https://img.b2bpic.net/free-photo/young-stylish-skateboarder-black-hoodie-cap-sits-ramp-skatepark-summer-time_613910-20869.jpg?_wi=1" },
+  { title: "Conjuntos Urbanos Unisex", description: "Prendas cómodas con estilo propio y materiales de alta calidad artesanal.", price: "79,90 €", imageSrc: "https://img.b2bpic.net/free-photo/modern-interracial-young-couple-wearing-sunglasses-standing-staircase-looking-each-other_23-2148151901.jpg?_wi=1" },
 ];
 
 const mod = (value: number, total: number) => ((value % total) + total) % total;

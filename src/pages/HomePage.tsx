@@ -13,6 +13,7 @@ const FEATURED_ITEMS = [
     title: "Chaqueta Denim Urbana",
     description: "Confeccionada a mano con acabados duraderos y actitud callejera única.",
     meta: "Edición limitada",
+    price: "89,90 €",
     href: "#productos",
     imageSrc: "https://img.b2bpic.net/free-photo/portrait-redhead-girl-wearing-trendy-clothes-with-wireless-headphones-holding-takeaway-coffee-outside-cafe_613910-17706.jpg?_wi=2",
     imageAlt: "Chaqueta Denim Urbana VIBE GUA"
@@ -21,6 +22,7 @@ const FEATURED_ITEMS = [
     title: "Polera Oversize VIBE",
     description: "Algodón cien por ciento orgánico con corte holgado y diseño minimalista.",
     meta: "100% orgánico",
+    price: "34,90 €",
     href: "#productos",
     imageSrc: "https://img.b2bpic.net/free-photo/upset-european-man-white-shirt-with-tattooed-arms-sitting-outdoors_181624-59916.jpg?_wi=2",
     imageAlt: "Polera Oversize VIBE GUA"
@@ -29,6 +31,7 @@ const FEATURED_ITEMS = [
     title: "Gorros y Accesorios Street",
     description: "Detalles artesanales que completan tu estilo urbano diario con autenticidad.",
     meta: "Diseño exclusivo",
+    price: "24,90 €",
     href: "#productos",
     imageSrc: "https://img.b2bpic.net/free-photo/stylish-casual-hipster-girl-cap-jeans-wear-against-large-graffiti-wall_627829-7731.jpg?_wi=2",
     imageAlt: "Gorros y Accesorios Street VIBE GUA"
@@ -37,6 +40,7 @@ const FEATURED_ITEMS = [
     title: "Colección Edición Arte",
     description: "Piezas únicas pintadas a mano inspiradas en el arte urbano contemporáneo.",
     meta: "12+ diseños",
+    price: "99,90 €",
     href: "#productos",
     imageSrc: "https://img.b2bpic.net/free-photo/young-stylish-skateboarder-black-hoodie-cap-sits-ramp-skatepark-summer-time_613910-20869.jpg?_wi=2",
     imageAlt: "Colección Edición Arte VIBE GUA"
@@ -45,6 +49,7 @@ const FEATURED_ITEMS = [
     title: "Conjuntos Urbanos Unisex",
     description: "Prendas cómodas con estilo propio y materiales de alta calidad artesanal.",
     meta: "Estilo propio",
+    price: "79,90 €",
     href: "#productos",
     imageSrc: "https://img.b2bpic.net/free-photo/modern-interracial-young-couple-wearing-sunglasses-standing-staircase-looking-each-other_23-2148151901.jpg?_wi=2",
     imageAlt: "Conjuntos Urbanos Unisex VIBE GUA"
@@ -53,6 +58,7 @@ const FEATURED_ITEMS = [
     title: "Pantalón Cargo Streetwear",
     description: "Pantalón cargo estructurado con múltiples bolsillos tácticos y ajuste personalizado.",
     meta: "Resistencia & Estilo",
+    price: "59,90 €",
     href: "#productos",
     imageSrc: "https://img.b2bpic.net/free-photo/fine-art_1122-2028.jpg?_wi=1",
     imageAlt: "Pantalón Cargo Streetwear VIBE GUA"
