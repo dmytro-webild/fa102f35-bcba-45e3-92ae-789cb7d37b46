@@ -59,8 +59,8 @@ const STORE_PRODUCTS: Product[] = [
         label: "Prenda • Vista Frontal"
       },
       {
-        src: "photo://urban denim jacket back view embroidery details close up",
-        alt: "Chaqueta Denim Urbana VIBE GUA - Vista posterior y bordado",
+        src: "https://img.b2bpic.net/free-photo/back-view-fit-body-younf-motocyclist-wears-helmet-black-longsleeve-henley-shirt-club-denim-jacket-with-his-hands-up_346278-974.jpg",
+        alt: "Back view on fit body of younf motocyclist wears helmet, black longsleeve henley shirt and club denim jacket with his ha",
         type: "product",
         label: "Prenda • Vista Posterior"
       },
@@ -71,14 +71,14 @@ const STORE_PRODUCTS: Product[] = [
         label: "Modelo • Estilo Urbano"
       },
       {
-        src: "photo://stylish male model wearing oversized denim jacket urban street photo",
-        alt: "Modelo masculino con Chaqueta Denim Urbana VIBE GUA en la calle",
+        src: "https://img.b2bpic.net/free-photo/man-with-skateboard_23-2148012853.jpg",
+        alt: "Man with skateboard",
         type: "model",
         label: "Modelo • Lookbook Calle"
       },
       {
-        src: "photo://fashion model wearing denim jacket outdoors city backdrop",
-        alt: "Modelo luciendo Chaqueta Denim Urbana en exterior",
+        src: "https://img.b2bpic.net/free-photo/happy-woman-posing-her-bike-street_23-2148765706.jpg",
+        alt: "Happy woman posing on her bike in the street",
         type: "model",
         label: "Modelo • Sesión Exterior"
       }
@@ -94,14 +94,14 @@ const STORE_PRODUCTS: Product[] = [
     description: "Algodón cien por ciento orgánico con corte holgado y diseño minimalista.",
     images: [
       {
-        src: "photo://minimalist white oversized t-shirt product photo front view studio",
-        alt: "Polera Oversize VIBE GUA - Vista frontal de la prenda",
+        src: "https://img.b2bpic.net/free-photo/young-girl-white-t-shirt-holding-hand-head-looking-upset-front-view_176474-59080.jpg",
+        alt: "Young girl in white t-shirt holding hand on head and looking upset , front view.",
         type: "product",
         label: "Prenda • Vista Frontal"
       },
       {
-        src: "photo://white organic cotton t-shirt fabric detail and logo back view",
-        alt: "Polera Oversize VIBE GUA - Vista posterior y detalle",
+        src: "https://img.b2bpic.net/free-photo/handsome-teen-boy-white-t-shirt_176474-96285.jpg",
+        alt: "Handsome teen boy in a white t-shirt",
         type: "product",
         label: "Prenda • Vista Posterior"
       },
@@ -112,14 +112,14 @@ const STORE_PRODUCTS: Product[] = [
         label: "Modelo • Look Casual"
       },
       {
-        src: "photo://young female model wearing loose white streetwear t-shirt outdoors",
-        alt: "Modelo femenina luciendo Polera Oversize VIBE GUA al aire libre",
+        src: "https://img.b2bpic.net/free-photo/beautiful-skater-girl-grey-t-short-stays-front-white-wall_231208-2345.jpg",
+        alt: "Beautiful Skater girl in grey t-short stays in front of white wall",
         type: "model",
         label: "Modelo • Estilo Libre"
       },
       {
-        src: "photo://urban model posing in white oversize t-shirt graffiti wall",
-        alt: "Modelo frente a mural urbano vistiendo Polera Oversize VIBE GUA",
+        src: "https://img.b2bpic.net/free-photo/portrait-handsome-asian-man-using-smartphone-outdoors-city_23-2149086963.jpg",
+        alt: "Portrait of handsome asian man using smartphone outdoors in the city",
         type: "model",
         label: "Modelo • Fondo Urbano"
       }
@@ -135,14 +135,14 @@ const STORE_PRODUCTS: Product[] = [
     description: "Detalles artesanales que completan tu estilo urbano diario con autenticidad.",
     images: [
       {
-        src: "photo://streetwear beanie cap product shot front view on dark background",
-        alt: "Gorro y Accesorios Street VIBE GUA - Vista principal del producto",
+        src: "https://img.b2bpic.net/free-photo/teenage-girl-color-beanie-youth-apparel-shoot_53876-102321.jpg",
+        alt: "Teenage girl in color beanie for youth apparel shoot",
         type: "product",
         label: "Prenda • Vista Principal"
       },
       {
-        src: "photo://urban cap side detail embroidered badge close up",
-        alt: "Gorro y Accesorios Street VIBE GUA - Detalle de bordado lateral",
+        src: "https://img.b2bpic.net/free-photo/creative-trucker-hat-still-life_23-2149504629.jpg",
+        alt: "Creative trucker hat still life",
         type: "product",
         label: "Prenda • Detalle Bordado"
       },
@@ -153,14 +153,14 @@ const STORE_PRODUCTS: Product[] = [
         label: "Modelo • Estilo Hipster"
       },
       {
-        src: "photo://cool skater guy wearing street cap outdoors in skatepark",
-        alt: "Modelo skater luciendo gorro de la colección VIBE GUA",
+        src: "https://img.b2bpic.net/free-photo/top-view-happy-african-male-teenager-lying-grass_171337-9554.jpg",
+        alt: "Top view of a happy african male teenager lying on a grass",
         type: "model",
         label: "Modelo • Skater Style"
       },
       {
-        src: "photo://urban fashion model wearing beanie in city street portrait",
-        alt: "Retrato de modelo vistiendo gorro urbano VIBE GUA",
+        src: "https://img.b2bpic.net/free-photo/fascinating-white-girl-touching-her-face-laughing-urban-background-refined-blonde-woman-stylish-red-hat-spending-time-outdoor-spring-weekend_197531-25911.jpg",
+        alt: "Fascinating white girl touching her face and laughing on urban background Refined blonde woman in stylish red hat spendi",
         type: "model",
         label: "Modelo • Retrato Calle"
       }
@@ -176,14 +176,14 @@ const STORE_PRODUCTS: Product[] = [
     description: "Piezas únicas pintadas a mano inspiradas en el arte urbano contemporáneo.",
     images: [
       {
-        src: "photo://hand painted artistic hoodie streetwear product photo front",
-        alt: "Colección Edición Arte VIBE GUA - Sudadera pintada vista frontal",
+        src: "https://img.b2bpic.net/free-photo/fine-art_1122-2028.jpg",
+        alt: "fine art",
         type: "product",
         label: "Prenda • Vista Frontal Arte"
       },
       {
-        src: "photo://painted urban hoodie back detail custom art illustration",
-        alt: "Colección Edición Arte VIBE GUA - Vista posterior con obra pintada a mano",
+        src: "https://img.b2bpic.net/free-photo/hooded-sweatshirt-black-perfect-autumn-generated-by-ai_188544-40075.jpg",
+        alt: "Hooded sweatshirt in black perfect for autumn generated by AI",
         type: "product",
         label: "Prenda • Detalle Ilustración"
       },
@@ -194,14 +194,14 @@ const STORE_PRODUCTS: Product[] = [
         label: "Modelo • Skatepark"
       },
       {
-        src: "photo://streetwear artist model wearing custom art hoodie in gallery",
-        alt: "Modelo en galería de arte con sudadera pintada VIBE GUA",
+        src: "https://img.b2bpic.net/free-photo/young-girl-white-sweatshirt_114579-21995.jpg",
+        alt: "Young girl in white sweatshirt.",
         type: "model",
         label: "Modelo • Galería Urbana"
       },
       {
-        src: "photo://fashion model wearing art edition hoodie city night lights",
-        alt: "Modelo en la ciudad de noche luciendo la prenda Edición Arte",
+        src: "https://img.b2bpic.net/free-photo/skater-girl-urban-hiding-her-face-from-sun_23-2148787280.jpg",
+        alt: "Skater girl in the urban hiding her face from the sun",
         type: "model",
         label: "Modelo • Noche Urbana"
       }
@@ -217,14 +217,14 @@ const STORE_PRODUCTS: Product[] = [
     description: "Prendas cómodas con estilo propio y materiales de alta calidad artesanal.",
     images: [
       {
-        src: "photo://unisex streetwear matching tracksuit set product photo studio",
-        alt: "Conjuntos Urbanos Unisex VIBE GUA - Vista completa del conjunto",
+        src: "https://img.b2bpic.net/free-photo/attractive-woman-stylish-hipster-outfit-yellow-top-white-isolated-wall_285396-9996.jpg",
+        alt: "Attractive woman in stylish hipster outfit yellow top on white isolated wall",
         type: "product",
         label: "Prenda • Vista Completa"
       },
       {
-        src: "photo://unisex urban apparel flat lay detail texture",
-        alt: "Conjuntos Urbanos Unisex VIBE GUA - Detalle de acabado y costuras",
+        src: "https://img.b2bpic.net/free-photo/abstract-background-blue-tones_1127-2180.jpg",
+        alt: "Abstract background in blue tones",
         type: "product",
         label: "Prenda • Detalle Textura"
       },
@@ -235,14 +235,14 @@ const STORE_PRODUCTS: Product[] = [
         label: "Modelos • Estilo Pareja"
       },
       {
-        src: "photo://female model wearing unisex street tracksuit sitting on stairs",
-        alt: "Modelo femenina luciendo conjunto unisex en escaleras",
+        src: "https://img.b2bpic.net/free-photo/stock-photo-beautiful-young-woman-olive-sportive-suit-black-sneakers-walking-with-hands-pockets-trendy-model-sportsuit-with-joggers-hoodie-walking-inthe-street_132075-9178.jpg",
+        alt: "Stock photo of a beautiful young woman in olive sportive suit and black sneakers walking with hands in pockets. Trendy m",
         type: "model",
         label: "Modelo • Look Femenino"
       },
       {
-        src: "photo://male model wearing unisex urban set walking in city street",
-        alt: "Modelo masculino caminando por la ciudad con el conjunto unisex",
+        src: "https://img.b2bpic.net/free-photo/fit-adult-man-exercising-outdoors_23-2148531081.jpg",
+        alt: "Fit adult man exercising outdoors",
         type: "model",
         label: "Modelo • Look Masculino"
       }
@@ -258,14 +258,14 @@ const STORE_PRODUCTS: Product[] = [
     description: "Pantalón cargo estructurado con múltiples bolsillos tácticos y ajuste personalizado.",
     images: [
       {
-        src: "photo://black tactical streetwear cargo pants product photo studio",
-        alt: "Pantalón Cargo Streetwear VIBE GUA - Vista frontal del producto",
+        src: "https://img.b2bpic.net/free-photo/young-adult-tokyo-streets_23-2149389130.jpg",
+        alt: "Young adult on tokyo streets",
         type: "product",
         label: "Prenda • Vista Frontal"
       },
       {
-        src: "photo://cargo pants tactical pocket detail metal buckle",
-        alt: "Pantalón Cargo Streetwear VIBE GUA - Detalle de bolsillos tácticos y hebilla",
+        src: "https://img.b2bpic.net/free-photo/portrait-redhead-girl-wearing-trendy-clothes-with-wireless-headphones-holding-takeaway-coffee-outside-cafe_613910-17706.jpg?_wi=2",
+        alt: "cargo pants tactical pocket detail metal buckle",
         type: "product",
         label: "Prenda • Detalle Bolsillos"
       },
@@ -276,14 +276,14 @@ const STORE_PRODUCTS: Product[] = [
         label: "Modelo • Arte Moda"
       },
       {
-        src: "photo://streetwear model wearing black cargo pants and sneakers urban style",
-        alt: "Modelo urbano vistiendo pantalón cargo con zapatillas",
+        src: "https://img.b2bpic.net/free-photo/portrait-redhead-girl-wearing-trendy-clothes-with-wireless-headphones-holding-takeaway-coffee-outside-cafe_613910-17706.jpg?_wi=2",
+        alt: "streetwear model wearing black cargo pants and sneakers urban style",
         type: "model",
         label: "Modelo • Street Style"
       },
       {
-        src: "photo://model posing in cargo trousers city architecture backdrop",
-        alt: "Modelo luciendo pantalón cargo táctico con fondo de arquitectura",
+        src: "https://img.b2bpic.net/free-photo/portrait-redhead-girl-wearing-trendy-clothes-with-wireless-headphones-holding-takeaway-coffee-outside-cafe_613910-17706.jpg?_wi=2",
+        alt: "model posing in cargo trousers city architecture backdrop",
         type: "model",
         label: "Modelo • Arquitectura Urb"
       }
