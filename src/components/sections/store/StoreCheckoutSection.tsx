@@ -65,7 +65,7 @@ const STORE_PRODUCTS: Product[] = [
         label: "Prenda • Vista Posterior"
       },
       {
-        src: "https://img.b2bpic.net/free-photo/portrait-redhead-girl-wearing-trendy-clothes-with-wireless-headphones-holding-takeaway-coffee-outside-cafe_613910-17706.jpg?_wi=2",
+        src: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920888863-027dfa32.png",
         alt: "Modelo luciendo la Chaqueta Denim Urbana en la ciudad",
         type: "model",
         label: "Modelo • Estilo Urbano"
@@ -176,7 +176,7 @@ const STORE_PRODUCTS: Product[] = [
     description: "Piezas únicas pintadas a mano inspiradas en el arte urbano contemporáneo.",
     images: [
       {
-        src: "https://img.b2bpic.net/free-photo/fine-art_1122-2028.jpg",
+        src: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920876143-0hboqp7r.png",
         alt: "fine art",
         type: "product",
         label: "Prenda • Vista Frontal Arte"
@@ -270,19 +270,19 @@ const STORE_PRODUCTS: Product[] = [
         label: "Prenda • Detalle Bolsillos"
       },
       {
-        src: "https://img.b2bpic.net/free-photo/fine-art_1122-2028.jpg",
+        src: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920876143-0hboqp7r.png",
         alt: "Modelo posando con Pantalón Cargo Streetwear VIBE GUA",
         type: "model",
         label: "Modelo • Arte Moda"
       },
       {
-        src: "https://img.b2bpic.net/free-photo/portrait-redhead-girl-wearing-trendy-clothes-with-wireless-headphones-holding-takeaway-coffee-outside-cafe_613910-17706.jpg?_wi=2",
+        src: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920888863-027dfa32.png",
         alt: "streetwear model wearing black cargo pants and sneakers urban style",
         type: "model",
         label: "Modelo • Street Style"
       },
       {
-        src: "https://img.b2bpic.net/free-photo/portrait-redhead-girl-wearing-trendy-clothes-with-wireless-headphones-holding-takeaway-coffee-outside-cafe_613910-17706.jpg?_wi=2",
+        src: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920888863-027dfa32.png",
         alt: "model posing in cargo trousers city architecture backdrop",
         type: "model",
         label: "Modelo • Arquitectura Urb"
