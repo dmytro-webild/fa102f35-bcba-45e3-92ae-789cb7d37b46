@@ -69,7 +69,7 @@ const STORE_PRODUCTS: Product[] = [
         label: "Modelo • Estilo Urbano"
       },
       {
-        src: "https://img.b2bpic.net/free-photo/man-with-skateboard_23-2148012853.jpg",
+        src: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797923897959-u797ds03.png",
         alt: "Hombre con chaqueta denim y skateboard",
         type: "model",
         label: "Modelo • Lookbook Calle"
