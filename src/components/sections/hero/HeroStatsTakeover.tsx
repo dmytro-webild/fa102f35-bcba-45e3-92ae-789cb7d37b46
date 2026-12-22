@@ -8,6 +8,7 @@ import NickhoOdometer from "@/components/kit/NickhoOdometer";
 import GrainTitle from "@/components/kit/GrainTitle";
 import DottedGlobe from "@/components/showcase/DottedGlobe";
 import DitherParticles from "@/components/showcase/DitherParticles";
+import HeatPixelField from "@/components/showcase/HeatPixelField";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -133,6 +134,7 @@ const HeroStatsTakeover = ({
       aria-label={ariaLabel || "Hero section"}
       className={cn("relative flex min-h-svh flex-col overflow-hidden bg-background text-foreground lg:min-h-[44rem]", className)}
     >
+      <HeatPixelField className="absolute inset-0 z-0 pointer-events-none opacity-80" />
       <motion.div aria-hidden="true" style={reduce ? undefined : ({ y: photoY } as unknown as MotionStyle)} className="absolute inset-0 opacity-40">
         <motion.div
           initial={reduce ? false : { scale: 1.2 }}
