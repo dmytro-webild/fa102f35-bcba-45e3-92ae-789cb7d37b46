@@ -70,7 +70,7 @@ export default function HomePage() {
     <>
       <div id="home" data-webild-section="HeroStatsTakeover" data-webild-section-id="HeroStatsTakeover-1" data-section="home">
         <HeroStatsTakeover
-          title="VIBE GUA: Ropa con Actitud"
+          title="welcome to        vibe gua"
           description="Descubre ropa urbana de calidad artesanal con estilo propio y diseños exclusivos creados para tu día a día."
           stats={[
             {
