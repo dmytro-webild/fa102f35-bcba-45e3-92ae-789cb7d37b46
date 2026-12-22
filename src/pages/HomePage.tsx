@@ -15,7 +15,7 @@ const FEATURED_ITEMS = [
     meta: "Edición limitada",
     price: "89,90 €",
     href: "#productos",
-    imageSrc: "https://img.b2bpic.net/free-photo/portrait-redhead-girl-wearing-trendy-clothes-with-wireless-headphones-holding-takeaway-coffee-outside-cafe_613910-17706.jpg?_wi=2",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797918938460-uqiinf1e.png",
     imageAlt: "Chaqueta Denim Urbana VIBE GUA"
   },
   {
