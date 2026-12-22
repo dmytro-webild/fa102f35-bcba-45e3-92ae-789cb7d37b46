@@ -11,8 +11,6 @@ import {
   Truck,
   RefreshCw,
   Smartphone,
-  Camera,
-  UserCheck,
   Maximize2,
   X,
   ChevronLeft,
@@ -60,7 +58,7 @@ const STORE_PRODUCTS: Product[] = [
       },
       {
         src: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797919298335-0qoxkdeu.png",
-        alt: "Back view on fit body of younf motocyclist wears helmet, black longsleeve henley shirt and club denim jacket with his ha",
+        alt: "Chaqueta Denim Urbana VIBE GUA - Vista posterior",
         type: "product",
         label: "Prenda • Vista Posterior"
       },
@@ -72,13 +70,13 @@ const STORE_PRODUCTS: Product[] = [
       },
       {
         src: "https://img.b2bpic.net/free-photo/man-with-skateboard_23-2148012853.jpg",
-        alt: "Man with skateboard",
+        alt: "Hombre con chaqueta denim y skateboard",
         type: "model",
         label: "Modelo • Lookbook Calle"
       },
       {
         src: "https://img.b2bpic.net/free-photo/happy-woman-posing-her-bike-street_23-2148765706.jpg",
-        alt: "Happy woman posing on her bike in the street",
+        alt: "Mujer posando en bicicleta con chaqueta denim",
         type: "model",
         label: "Modelo • Sesión Exterior"
       }
@@ -95,13 +93,13 @@ const STORE_PRODUCTS: Product[] = [
     images: [
       {
         src: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920408398-3o2510as.png",
-        alt: "Young girl in white t-shirt holding hand on head and looking upset , front view.",
+        alt: "Polera Oversize VIBE GUA - Vista frontal",
         type: "product",
         label: "Prenda • Vista Frontal"
       },
       {
         src: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920415906-alnvig0v.png",
-        alt: "Handsome teen boy in a white t-shirt",
+        alt: "Polera Oversize VIBE GUA - Vista posterior",
         type: "product",
         label: "Prenda • Vista Posterior"
       },
@@ -113,13 +111,13 @@ const STORE_PRODUCTS: Product[] = [
       },
       {
         src: "https://img.b2bpic.net/free-photo/beautiful-skater-girl-grey-t-short-stays-front-white-wall_231208-2345.jpg",
-        alt: "Beautiful Skater girl in grey t-short stays in front of white wall",
+        alt: "Chica skater luciendo polera oversize",
         type: "model",
         label: "Modelo • Estilo Libre"
       },
       {
         src: "https://img.b2bpic.net/free-photo/portrait-handsome-asian-man-using-smartphone-outdoors-city_23-2149086963.jpg",
-        alt: "Portrait of handsome asian man using smartphone outdoors in the city",
+        alt: "Modelo masculino en la ciudad con polera oversize",
         type: "model",
         label: "Modelo • Fondo Urbano"
       }
@@ -136,13 +134,13 @@ const STORE_PRODUCTS: Product[] = [
     images: [
       {
         src: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920427087-ouxfw2uu.png",
-        alt: "Teenage girl in color beanie for youth apparel shoot",
+        alt: "Gorro Street VIBE GUA - Vista principal",
         type: "product",
         label: "Prenda • Vista Principal"
       },
       {
         src: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920438749-pwhfe69u.png",
-        alt: "Creative trucker hat still life",
+        alt: "Gorro Street VIBE GUA - Detalle bordado",
         type: "product",
         label: "Prenda • Detalle Bordado"
       },
@@ -154,13 +152,13 @@ const STORE_PRODUCTS: Product[] = [
       },
       {
         src: "https://img.b2bpic.net/free-photo/top-view-happy-african-male-teenager-lying-grass_171337-9554.jpg",
-        alt: "Top view of a happy african male teenager lying on a grass",
+        alt: "Joven posando con gorro street en el césped",
         type: "model",
         label: "Modelo • Skater Style"
       },
       {
         src: "https://img.b2bpic.net/free-photo/fascinating-white-girl-touching-her-face-laughing-urban-background-refined-blonde-woman-stylish-red-hat-spending-time-outdoor-spring-weekend_197531-25911.jpg",
-        alt: "Fascinating white girl touching her face and laughing on urban background Refined blonde woman in stylish red hat spendi",
+        alt: "Mujer con gorro estilo street en la ciudad",
         type: "model",
         label: "Modelo • Retrato Calle"
       }
@@ -177,13 +175,13 @@ const STORE_PRODUCTS: Product[] = [
     images: [
       {
         src: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920876143-0hboqp7r.png",
-        alt: "fine art",
+        alt: "Colección Edición Arte VIBE GUA - Vista frontal",
         type: "product",
         label: "Prenda • Vista Frontal Arte"
       },
       {
         src: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920474347-xi6fyrrw.png",
-        alt: "Hooded sweatshirt in black perfect for autumn generated by AI",
+        alt: "Sudadera Edición Arte - Detalle ilustración",
         type: "product",
         label: "Prenda • Detalle Ilustración"
       },
@@ -195,13 +193,13 @@ const STORE_PRODUCTS: Product[] = [
       },
       {
         src: "https://img.b2bpic.net/free-photo/young-girl-white-sweatshirt_114579-21995.jpg",
-        alt: "Young girl in white sweatshirt.",
+        alt: "Modelo luciendo sudadera de la colección de arte",
         type: "model",
         label: "Modelo • Galería Urbana"
       },
       {
         src: "https://img.b2bpic.net/free-photo/skater-girl-urban-hiding-her-face-from-sun_23-2148787280.jpg",
-        alt: "Skater girl in the urban hiding her face from the sun",
+        alt: "Modelo urbana con sudadera de diseño artesanal",
         type: "model",
         label: "Modelo • Noche Urbana"
       }
@@ -218,13 +216,13 @@ const STORE_PRODUCTS: Product[] = [
     images: [
       {
         src: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920487022-wj5vjdbo.png",
-        alt: "Attractive woman in stylish hipster outfit yellow top on white isolated wall",
+        alt: "Conjuntos Urbanos Unisex VIBE GUA - Vista completa",
         type: "product",
         label: "Prenda • Vista Completa"
       },
       {
         src: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920498302-menl0p6w.png",
-        alt: "Abstract background in blue tones",
+        alt: "Conjuntos Urbanos Unisex - Detalle textura",
         type: "product",
         label: "Prenda • Detalle Textura"
       },
@@ -236,13 +234,13 @@ const STORE_PRODUCTS: Product[] = [
       },
       {
         src: "https://img.b2bpic.net/free-photo/stock-photo-beautiful-young-woman-olive-sportive-suit-black-sneakers-walking-with-hands-pockets-trendy-model-sportsuit-with-joggers-hoodie-walking-inthe-street_132075-9178.jpg",
-        alt: "Stock photo of a beautiful young woman in olive sportive suit and black sneakers walking with hands in pockets. Trendy m",
+        alt: "Modelo caminando con conjunto urbano deportivo",
         type: "model",
         label: "Modelo • Look Femenino"
       },
       {
         src: "https://img.b2bpic.net/free-photo/fit-adult-man-exercising-outdoors_23-2148531081.jpg",
-        alt: "Fit adult man exercising outdoors",
+        alt: "Modelo masculino con conjunto urbano al aire libre",
         type: "model",
         label: "Modelo • Look Masculino"
       }
@@ -259,31 +257,31 @@ const STORE_PRODUCTS: Product[] = [
     images: [
       {
         src: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920512296-z1lhnuh3.png",
-        alt: "Young adult on tokyo streets",
+        alt: "Pantalón Cargo Streetwear VIBE GUA - Vista frontal",
         type: "product",
         label: "Prenda • Vista Frontal"
       },
       {
         src: "https://images.pexels.com/photos/8133993/pexels-photo-8133993.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=8133993",
-        alt: "cargo pants tactical pocket detail metal buckle",
+        alt: "Pantalón Cargo - Detalle bolsillos tácticos",
         type: "product",
         label: "Prenda • Detalle Bolsillos"
       },
       {
-        src: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920876143-0hboqp7r.png",
-        alt: "Modelo posando con Pantalón Cargo Streetwear VIBE GUA",
+        src: "https://img.b2bpic.net/free-photo/portrait-young-woman-dressed-2000-s-fashion-style_23-2149870093.jpg",
+        alt: "Portrait of young woman dressed in 2000s fashion style",
         type: "model",
-        label: "Modelo • Arte Moda"
+        label: "Modelo • Lookbook Urbano"
       },
       {
-        src: "https://images.pexels.com/photos/32228687/pexels-photo-32228687.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=32228687",
-        alt: "streetwear model wearing black cargo pants and sneakers urban style",
+        src: "https://img.b2bpic.net/free-photo/close-up-portrait-beautiful-teenager_23-2149153357.jpg",
+        alt: "Close up portrait of beautiful teenager",
         type: "model",
         label: "Modelo • Street Style"
       },
       {
-        src: "https://images.pexels.com/photos/32228687/pexels-photo-32228687.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=32228687",
-        alt: "model posing in cargo trousers city architecture backdrop",
+        src: "https://img.b2bpic.net/free-photo/outdoor-photo-gorgeous-caucasian-lady-with-red-hair-walking-around-town-fashionable-female-model-straw-hat-posing-with-pleasure-warm-day_197531-10162.jpg",
+        alt: "Outdoor photo of gorgeous caucasian lady with red hair walking around town. Fashionable female model in straw hat posing",
         type: "model",
         label: "Modelo • Arquitectura Urb"
       }
@@ -301,7 +299,6 @@ type ProductCardProps = {
 
 function ProductCardItem({ product, isSelected, onSelectProduct, onOpenGallery }: ProductCardProps) {
   const [activeImageIndex, setActiveImageIndex] = useState<number>(0);
-  const [activeTab, setActiveTab] = useState<"all" | "product" | "model">("all");
 
   const activeImage = product.images[activeImageIndex] || product.images[0];
 
@@ -315,8 +312,7 @@ function ProductCardItem({ product, isSelected, onSelectProduct, onOpenGallery }
     setActiveImageIndex((prev) => (prev === product.images.length - 1 ? 0 : prev + 1));
   };
 
-  const productPhotosCount = product.images.filter((img) => img.type === "product").length;
-  const modelPhotosCount = product.images.filter((img) => img.type === "model").length;
+  const productPhotos = product.images.filter((img) => img.type === "product");
 
   return (
     <div
@@ -328,45 +324,6 @@ function ProductCardItem({ product, isSelected, onSelectProduct, onOpenGallery }
       )}
     >
       <div>
-        {/* Category Filter Bar above Image */}
-        <div className="p-3 bg-muted/40 border-b border-border flex items-center justify-between text-xs font-serif uppercase tracking-wider">
-          <span className="text-muted-foreground text-[11px] flex items-center gap-1 font-bold">
-            <Layers className="w-3.5 h-3.5 text-accent" /> {product.images.length} fotos
-          </span>
-          <div className="flex items-center gap-1">
-            <button
-              type="button"
-              onClick={() => setActiveTab("all")}
-              className={cn(
-                "px-2 py-0.5 rounded-[var(--radius)] transition-colors text-[10px]",
-                activeTab === "all" ? "bg-accent text-accent-foreground font-bold" : "text-muted-foreground hover:text-foreground"
-              )}
-            >
-              Todas
-            </button>
-            <button
-              type="button"
-              onClick={() => setActiveTab("product")}
-              className={cn(
-                "px-2 py-0.5 rounded-[var(--radius)] transition-colors text-[10px] flex items-center gap-1",
-                activeTab === "product" ? "bg-accent text-accent-foreground font-bold" : "text-muted-foreground hover:text-foreground"
-              )}
-            >
-              <Camera className="w-3 h-3" /> Prenda ({productPhotosCount})
-            </button>
-            <button
-              type="button"
-              onClick={() => setActiveTab("model")}
-              className={cn(
-                "px-2 py-0.5 rounded-[var(--radius)] transition-colors text-[10px] flex items-center gap-1",
-                activeTab === "model" ? "bg-accent text-accent-foreground font-bold" : "text-muted-foreground hover:text-foreground"
-              )}
-            >
-              <UserCheck className="w-3 h-3" /> Modelos ({modelPhotosCount})
-            </button>
-          </div>
-        </div>
-
         {/* Main Image Box */}
         <div className="relative aspect-[4/3] overflow-hidden bg-muted group">
           <Media
@@ -436,37 +393,42 @@ function ProductCardItem({ product, isSelected, onSelectProduct, onOpenGallery }
           </div>
         </div>
 
-        {/* Interactive Thumbnail Strip */}
-        <div className="p-3 bg-muted/20 border-b border-border space-y-1.5">
+        {/* View Switcher Pills - Clean button controls with zero duplicate image rendering */}
+        <div className="p-2.5 bg-muted/20 border-b border-border space-y-1.5">
           <div className="flex items-center justify-between text-[10px] font-serif uppercase text-muted-foreground">
-            <span>Fotos del producto y modelos:</span>
-            <span>Haz clic para cambiar</span>
+            <span className="font-bold flex items-center gap-1">
+              <Layers className="w-3.5 h-3.5 text-accent" /> Fotos de esta casilla ({product.images.length}):
+            </span>
+            <span>Cambiar vista</span>
           </div>
-          <div className="grid grid-cols-5 gap-1.5">
+          <div className="flex flex-wrap gap-1">
             {product.images.map((img, idx) => {
               const isImgActive = idx === activeImageIndex;
-              const isFilteredOut = activeTab !== "all" && img.type !== activeTab;
+              const productIndex = productPhotos.indexOf(img);
+              const label =
+                img.type === "product"
+                  ? `Prenda ${productIndex + 1}`
+                  : `Modelo ${idx - productPhotos.length + 1}`;
               return (
                 <button
                   key={idx}
                   type="button"
                   onClick={() => setActiveImageIndex(idx)}
                   className={cn(
-                    "relative aspect-square rounded-[var(--radius)] overflow-hidden border transition-all",
+                    "px-2.5 py-1 rounded-[var(--radius)] text-[10px] font-serif uppercase tracking-wider transition-all flex items-center gap-1 border",
                     isImgActive
-                      ? "border-accent ring-2 ring-accent/40 scale-95 z-10"
-                      : "border-border opacity-70 hover:opacity-100",
-                    isFilteredOut && "opacity-30 border-dashed"
+                      ? "bg-accent text-accent-foreground font-bold border-accent shadow-sm"
+                      : "bg-background/80 text-muted-foreground border-border hover:text-foreground hover:border-accent/40"
                   )}
-                  title={img.label}
+                  title={img.alt}
                 >
-                  <Media src={img.src} alt={img.alt} className="w-full h-full object-cover" />
                   <span
                     className={cn(
-                      "absolute top-0.5 right-0.5 w-2 h-2 rounded-full",
+                      "w-1.5 h-1.5 rounded-full shrink-0",
                       img.type === "product" ? "bg-accent" : "bg-sky-400"
                     )}
                   />
+                  <span>{label}</span>
                 </button>
               );
             })}
