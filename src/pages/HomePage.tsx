@@ -25,7 +25,7 @@ const FEATURED_ITEMS = [
     meta: "100% orgánico",
     price: "34,90 €",
     href: "#productos",
-    imageSrc: "https://img.b2bpic.net/free-photo/upset-european-man-white-shirt-with-tattooed-arms-sitting-outdoors_181624-59916.jpg?_wi=2",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920408398-3o2510as.png",
     imageAlt: "Polera Oversize VIBE GUA"
   },
   {
@@ -34,7 +34,7 @@ const FEATURED_ITEMS = [
     meta: "Diseño exclusivo",
     price: "24,90 €",
     href: "#productos",
-    imageSrc: "https://img.b2bpic.net/free-photo/stylish-casual-hipster-girl-cap-jeans-wear-against-large-graffiti-wall_627829-7731.jpg?_wi=2",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920427087-ouxfw2uu.png",
     imageAlt: "Gorros y Accesorios Street VIBE GUA"
   },
   {
@@ -43,7 +43,7 @@ const FEATURED_ITEMS = [
     meta: "12+ diseños",
     price: "99,90 €",
     href: "#productos",
-    imageSrc: "https://img.b2bpic.net/free-photo/young-stylish-skateboarder-black-hoodie-cap-sits-ramp-skatepark-summer-time_613910-20869.jpg?_wi=2",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920876143-0hboqp7r.png",
     imageAlt: "Colección Edición Arte VIBE GUA"
   },
   {
@@ -52,7 +52,7 @@ const FEATURED_ITEMS = [
     meta: "Estilo propio",
     price: "79,90 €",
     href: "#productos",
-    imageSrc: "https://img.b2bpic.net/free-photo/modern-interracial-young-couple-wearing-sunglasses-standing-staircase-looking-each-other_23-2148151901.jpg?_wi=2",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920487022-wj5vjdbo.png",
     imageAlt: "Conjuntos Urbanos Unisex VIBE GUA"
   },
   {
@@ -61,7 +61,7 @@ const FEATURED_ITEMS = [
     meta: "Resistencia & Estilo",
     price: "59,90 €",
     href: "#productos",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920465355-hfkjyzkj.png?_wi=1",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920512296-z1lhnuh3.png",
     imageAlt: "Pantalón Cargo Streetwear VIBE GUA"
   }
 ];
