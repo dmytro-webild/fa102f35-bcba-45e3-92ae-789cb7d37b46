@@ -65,7 +65,7 @@ const STORE_PRODUCTS: Product[] = [
         label: "Prenda • Vista Posterior"
       },
       {
-        src: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920888863-027dfa32.png",
+        src: "https://images.pexels.com/photos/32228687/pexels-photo-32228687.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=32228687",
         alt: "Modelo luciendo la Chaqueta Denim Urbana en la ciudad",
         type: "model",
         label: "Modelo • Estilo Urbano"
@@ -276,13 +276,13 @@ const STORE_PRODUCTS: Product[] = [
         label: "Modelo • Arte Moda"
       },
       {
-        src: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920888863-027dfa32.png",
+        src: "https://images.pexels.com/photos/32228687/pexels-photo-32228687.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=32228687",
         alt: "streetwear model wearing black cargo pants and sneakers urban style",
         type: "model",
         label: "Modelo • Street Style"
       },
       {
-        src: "https://storage.googleapis.com/webild/users/user_3NoZuYFObc1pmqrqeqs0H6Ell9O/uploaded-1797920888863-027dfa32.png",
+        src: "https://images.pexels.com/photos/32228687/pexels-photo-32228687.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=32228687",
         alt: "model posing in cargo trousers city architecture backdrop",
         type: "model",
         label: "Modelo • Arquitectura Urb"
